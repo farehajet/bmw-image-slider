@@ -13,9 +13,7 @@ A stylish and responsive BMW image slider built using HTML, CSS, and JavaScript.
 * Responsive design for different screen sizes.
 
 ## Video Demo
-[Watch BMW Image Slider Demo](
-
-)
+[Watch BMW Image Slider Demo](BMW video demo.mov)
 
 # Technologies Used
 
