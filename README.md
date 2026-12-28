@@ -11,9 +11,9 @@ A stylish and responsive BMW image slider built using HTML, CSS, and JavaScript.
 * Live image counter.
 * Hover effects on navigation buttons.
 * Responsive design for different screen sizes.
-
 ## Video Demo
-[Watch BMW Image Slider Demo](BMW video demo.mov)
+
+[▶ Watch BMW Image Slider Demo](./BMW%20video%20demo.mov)
 
 # Technologies Used
 
