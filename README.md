@@ -14,7 +14,9 @@ A stylish and responsive BMW image slider built using HTML, CSS, and JavaScript.
 
 ## 🎬 Video Demo
 
-[![BMW Image Slider Demo](https://img.shields.io/badge/▶_Watch-BMW_Image_Slider_Demo-blue?style=for-the-badge)](./BMW-Image-Slider-Demo.MP4)
+https://github.com/user-attachments/assets/1a033629-d34b-4800-bcfd-61bf1ce7914b
+
+
 
 # Technologies Used
 
